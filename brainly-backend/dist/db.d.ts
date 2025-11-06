@@ -52,8 +52,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: any;
         isValid?: any;
     }>;
-    type?: unknown;
     link?: unknown;
+    source?: unknown;
     title?: unknown;
     userId?: unknown;
 }, {}, {}, {}, mongoose.Document<unknown, {}, {
@@ -82,8 +82,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: any;
         isValid?: any;
     }>;
-    type?: unknown;
     link?: unknown;
+    source?: unknown;
     title?: unknown;
     userId?: unknown;
 }, {}, mongoose.DefaultSchemaOptions> & {
@@ -112,8 +112,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: any;
         isValid?: any;
     }>;
-    type?: unknown;
     link?: unknown;
+    source?: unknown;
     title?: unknown;
     userId?: unknown;
 } & {
@@ -130,8 +130,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: {} | null;
         isValid?: {} | null;
     }[];
-    type?: string | null;
     link?: string | null;
+    source?: string | null;
     title?: string | null;
     userId?: {
         prototype?: mongoose.Types.ObjectId | null;
@@ -152,8 +152,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: {} | null;
         isValid?: {} | null;
     }[];
-    type?: string | null;
     link?: string | null;
+    source?: string | null;
     title?: string | null;
     userId?: {
         prototype?: mongoose.Types.ObjectId | null;
@@ -174,8 +174,8 @@ export declare const ContentModel: mongoose.Model<{
         createFromBase64?: {} | null;
         isValid?: {} | null;
     }[];
-    type?: string | null;
     link?: string | null;
+    source?: string | null;
     title?: string | null;
     userId?: {
         prototype?: mongoose.Types.ObjectId | null;

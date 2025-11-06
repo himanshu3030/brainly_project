@@ -12,11 +12,11 @@ export const UserModel = mongoose.model("User", UserSchema);
 
 
 
-const contenttype = ['audio', 'video', 'image', 'article']
+const contenttype = ['audio', 'video', 'image', 'article', 'youtube']
 
 const ContentSchema = new Schema({
     link: {type: String, require: true},
-    type: {type: String, enum: contenttype, require: true},
+    source: {type: String, enum: contenttype, require: true},
     title: {type: String, require: true},
     tag: [{type: ObjectId, ref: 'Tag' }],
     userId: {type: ObjectId, ref: 'User', require: true}
