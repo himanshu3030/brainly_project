@@ -5,6 +5,8 @@ const app = express();
 import { JWT_SECRET } from "./config.js";
 import { usermiddleware } from "./middleware.js";
 import { random } from "./utilities.js";
+import cors from 'cors';
+app.use(cors());
 app.use(express.json());
 app.post("/api/v1/signup", async (req, res) => {
     const username = req.body.username;
@@ -20,11 +22,11 @@ app.post("/api/v1/signup", async (req, res) => {
     }
     catch (e) {
         res.status(411).json({
-            message: "dublicate user name"
+            message: "dublicate user name",
         });
     }
 });
-app.get("/api/v1/signin", async (req, res) => {
+app.post("/api/v1/signin", async (req, res) => {
     const username = req.body.username;
     const password = req.body.password;
     const UserExist = await UserModel.findOne({
@@ -48,14 +50,14 @@ app.get("/api/v1/signin", async (req, res) => {
         });
     }
 });
-app.post("/api/v1/content", usermiddleware, async (req, res) => {
+app.post("/api/v1/addcontent", usermiddleware, async (req, res) => {
     const title = req.body.title;
     const link = req.body.link;
-    const type = req.body.type;
+    const source = req.body.source;
     await ContentModel.create({
         title: title,
         link: link,
-        type: type,
+        source: source,
         // @ts-ignore
         userId: req.userId,
     });

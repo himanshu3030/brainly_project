@@ -5,6 +5,7 @@ import { Shareicon } from '../icons/Shareicon'
 import { CreateContentModel } from '../components/ui/CreateContentModel'
 import { useState } from 'react'
 import { Sidebar } from '../components/ui/Sidebar'
+import { Plusicon } from '../icons/Plusicon'
 
 function Dashboard() {
   const [open, setopen] = useState(false);
@@ -18,8 +19,8 @@ function Dashboard() {
 
         <div className="flex justify-end gap-2">
 
-          <Button variant="primary" text="Add Content" startIcon={<Shareicon />} onClick={() => setopen(true)} />
-          <Button variant="secondary" text="Add Content" />
+          <Button variant="secondary" text="Share Content" startIcon={<Shareicon/>}/>
+          <Button variant="primary" text="Add Content" startIcon={<Plusicon />} onClick={() => setopen(true)} />
         </div>
         <div className='flex'>
           <Card title='youtube' link='https://www.youtube.com/watch?v=ma7XMcvq8rI' type='youtube' />
